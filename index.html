@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KwanzaBet Angola - Bónus até 50.000 Kz | Apostas Desportivas e Casino</title>
+    <meta name="description" content="Receba até 50.000 Kz de bónus de boas-vindas na KwanzaBet Angola. Apostas desportivas e casino online. Cadastre-se agora!">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0a0a0a;
+            color: #fff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            padding: 15px 0;
+            box-shadow: 0 2px 20px rgba(255, 215, 0, 0.3);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            background: linear-gradient(135deg, #FFD700, #FFA500);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-align: center;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e22ce 100%);
+            padding: 60px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="2" fill="rgba(255,215,0,0.1)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .bonus-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #FFD700, #FFA500);
+            color: #000;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 20px;
+            animation: pulse 2s infinite;
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            color: #f0f0f0;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #10b981, #059669);
+            color: white;
+            padding: 18px 50px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 20px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 25px rgba(16, 185, 129, 0.4);
+            border: 2px solid #10b981;
+            cursor: pointer;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 35px rgba(16, 185, 129, 0.6);
+            background: linear-gradient(135deg, #059669, #047857);
+        }
+
+        .cta-button:active {
+            transform: translateY(-1px);
+        }
+
+        /* Trust Indicators */
+        .trust-bar {
+            background: rgba(255, 215, 0, 0.1);
+            padding: 15px;
+            text-align: center;
+            border-top: 2px solid #FFD700;
+            border-bottom: 2px solid #FFD700;
+        }
+
+        .trust-bar p {
+            font-size: 16px;
+            color: #FFD700;
+            font-weight: 600;
+        }
+
+        /* Features Section */
+        .features {
+            padding: 60px 20px;
+            background: #111;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            background: linear-gradient(135deg, #FFD700, #FFA500);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            border-color: #FFD700;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.3);
+        }
+
+        .feature-icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: #FFD700;
+        }
+
+        .feature-card p {
+            color: #ccc;
+            font-size: 16px;
+        }
+
+        /* How It Works */
+        .how-it-works {
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .step {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            border-left: 4px solid #10b981;
+        }
+
+        .step-number {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #10b981, #059669);
+            border-radius: 50%;
+            line-height: 50px;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .step h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #10b981;
+        }
+
+        /* Games Section */
+        .games {
+            padding: 60px 20px;
+            background: #0a0a0a;
+        }
+
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .game-card {
+            background: linear-gradient(135deg, #1e1e1e, #2a2a2a);
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid #333;
+            transition: all 0.3s ease;
+        }
+
+        .game-card:hover {
+            border-color: #FFA500;
+            transform: scale(1.05);
+        }
+
+        .game-icon {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .game-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #FFA500;
+        }
+
+        /* Social Proof */
+        .social-proof {
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #7e22ce, #6b21a8);
+            text-align: center;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .stat {
+            padding: 20px;
+        }
+
+        .stat-number {
+            font-size: 48px;
+            font-weight: bold;
+            color: #FFD700;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 18px;
+            color: #f0f0f0;
+        }
+
+        /* Final CTA */
+        .final-cta {
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #1a1a1a, #0a0a0a);
+            text-align: center;
+        }
+
+        .final-cta h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .final-cta p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            color: #ccc;
+        }
+
+        /* Footer */
+        footer {
+            background: #000;
+            padding: 30px 20px;
+            text-align: center;
+            border-top: 2px solid #FFD700;
+        }
+
+        footer p {
+            color: #888;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .disclaimer {
+            font-size: 12px;
+            color: #666;
+            max-width: 800px;
+            margin: 20px auto 0;
+            line-height: 1.5;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 32px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .cta-button {
+                padding: 16px 40px;
+                font-size: 18px;
+            }
+
+            .section-title {
+                font-size: 28px;
+            }
+
+            .features-grid,
+            .steps,
+            .games-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Animation for elements entering viewport */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">🎰 KWANZABET ANGOLA</div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="bonus-badge">🎁 BÓNUS DE BOAS-VINDAS</div>
+            <h1>Ganhe até 50.000 Kz<br>no Seu Cadastro!</h1>
+            <p>A melhor casa de apostas de Angola está a oferecer bónus incríveis para novos jogadores</p>
+            <a href="https://kwanzabet.ao/affiliates/?btag=2449351" class="cta-button">CRIAR CONTA E RECEBER BÓNUS</a>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <div class="trust-bar">
+        <p>✅ Mais de 50.000 angolanos já apostam na KwanzaBet | 🔒 100% Seguro e Confiável</p>
+    </div>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Por Que Escolher a KwanzaBet?</h2>
+            <div class="features-grid">
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">💰</div>
+                    <h3>Bónus Generosos</h3>
+                    <p>Receba até 50.000 Kz de bónus de boas-vindas ao criar a sua conta. Comece a apostar com saldo extra!</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Levantamentos Rápidos</h3>
+                    <p>Levante os seus ganhos de forma rápida e segura. Processamento em minutos!</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Apostas ao Vivo</h3>
+                    <p>Aposte em tempo real nos seus desportos favoritos. Futebol, basquete e muito mais!</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🎮</div>
+                    <h3>Casino Online</h3>
+                    <p>Centenas de jogos de casino: slots, roleta, blackjack e muito mais com dealers ao vivo!</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">📱</div>
+                    <h3>App Mobile</h3>
+                    <p>Aposte de qualquer lugar com o nosso site optimizado para telemóvel. Rápido e fácil!</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Totalmente Seguro</h3>
+                    <p>Plataforma licenciada e regulamentada. Os seus dados e dinheiro estão protegidos!</p>
+                </div>
+            </div>
+            <div style="text-align: center;">
+                <a href="https://kwanzabet.ao/affiliates/?btag=2449351" class="cta-button">COMEÇAR A APOSTAR AGORA</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">Como Funciona?</h2>
+            <div class="steps">
+                <div class="step fade-in">
+                    <div class="step-number">1</div>
+                    <h3>Clique no Botão</h3>
+                    <p>Clique em qualquer botão "Criar Conta" nesta página para ser redirecionado para a KwanzaBet</p>
+                </div>
+                <div class="step fade-in">
+                    <div class="step-number">2</div>
+                    <h3>Faça o Cadastro</h3>
+                    <p>Preencha os seus dados pessoais de forma rápida e segura. Processo simples em menos de 2 minutos</p>
+                </div>
+                <div class="step fade-in">
+                    <div class="step-number">3</div>
+                    <h3>Ative o Bónus</h3>
+                    <p>Faça o seu primeiro depósito e receba automaticamente até 50.000 Kz de bónus de boas-vindas</p>
+                </div>
+                <div class="step fade-in">
+                    <div class="step-number">4</div>
+                    <h3>Comece a Ganhar</h3>
+                    <p>Escolha o seu jogo favorito e comece a apostar com o seu saldo aumentado. Boa sorte!</p>
+                </div>
+            </div>
+            <div style="text-align: center;">
+                <a href="https://kwanzabet.ao/affiliates/?btag=2449351" class="cta-button">QUERO MEU BÓNUS AGORA</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section class="games">
+        <div class="container">
+            <h2 class="section-title">O Que Pode Apostar?</h2>
+            <div class="games-grid">
+                <div class="game-card fade-in">
+                    <div class="game-icon">⚽</div>
+                    <h3>Apostas Desportivas</h3>
+                    <p>Futebol, basquete, ténis e todos os seus desportos favoritos. Apostas pré-jogo e ao vivo com as melhores odds!</p>
+                </div>
+                <div class="game-card fade-in">
+                    <div class="game-icon">🎰</div>
+                    <h3>Slots & Jackpots</h3>
+                    <p>Centenas de slots com jackpots progressivos. Ganhe prémios milionários com uma única jogada!</p>
+                </div>
+                <div class="game-card fade-in">
+                    <div class="game-icon">🃏</div>
+                    <h3>Casino ao Vivo</h3>
+                    <p>Jogue com dealers reais em tempo real. Roleta, blackjack, bacará e poker ao vivo!</p>
+                </div>
+            </div>
+            <div style="text-align: center;">
+                <a href="https://kwanzabet.ao/affiliates/?btag=2449351" class="cta-button">EXPLORAR TODOS OS JOGOS</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Junte-se a Milhares de Vencedores</h2>
+            <p style="font-size: 20px;">A KwanzaBet é a casa de apostas mais confiável de Angola</p>
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-number">50.000+</div>
+                    <div class="stat-label">Jogadores Ativos</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">1.000+</div>
+                    <div class="stat-label">Jogos Disponíveis</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Suporte ao Cliente</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Seguro e Licenciado</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Não Perca Esta Oportunidade!</h2>
+            <p>Cadastre-se agora e receba até 50.000 Kz de bónus de boas-vindas</p>
+            <a href="https://kwanzabet.ao/affiliates/?btag=2449351" class="cta-button" style="font-size: 22px; padding: 20px 60px;">CRIAR CONTA GRÁTIS AGORA</a>
+            <p style="margin-top: 20px; font-size: 16px; color: #FFD700;">⏰ Oferta por tempo limitado! Aproveite enquanto dura!</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 KwanzaBet Angola. Jogue com responsabilidade.</p>
+            <p>🎰 A melhor experiência de apostas em Angola</p>
+            <div class="disclaimer">
+                <strong>Aviso:</strong> Este site é apenas informativo. Apostar envolve riscos. Jogue apenas o que pode perder. Proibido para menores de 18 anos. Se tem problemas com jogo, procure ajuda profissional. KwanzaBet é uma marca registrada e operada sob licença apropriada em Angola.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Redirect all links to affiliate URL
+        document.querySelectorAll('a[href*="kwanzabet"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                window.open('https://kwanzabet.ao/affiliates/?btag=2449351', '_blank');
+            });
+        });
+
+        // Simple fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = 'fadeInUp 0.8s ease forwards';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Track button clicks (you can integrate with analytics)
+        document.querySelectorAll('.cta-button').forEach(button => {
+            button.addEventListener('click', function() {
+                console.log('CTA Button clicked - User redirected to KwanzaBet');
+                // Add Google Analytics or Facebook Pixel tracking here if needed
+            });
+        });
+    </script>
+</body>
+  </html>
